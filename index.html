@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Masjid Al-Ikhlas PPC 6</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masjid Al-Ikhlas</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+    <!-- Navigation Bar -->
+    <nav class="bg-gray-800/90 backdrop-blur-sm fixed w-full z-50 top-0 border-b border-gray-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-emerald-400">Masjid Al-Ikhlas</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#beranda" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Beranda</a>
+                        <a href="#jadwal" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Jadwal Sholat</a>
+                        <a href="#kegiatan" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Kajian & Kegiatan</a>
+                        <a href="#donasi" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Donasi</a>
+                        <a href="#artikel" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Artikel</a>
+                        <a href="#kontak" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Kontak</a>
+                    </div>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button onclick="toggleMenu()" class="text-gray-300 hover:text-white">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 border-t border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#beranda" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Beranda</a>
+                <a href="#jadwal" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Jadwal Sholat</a>
+                <a href="#kegiatan" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Kajian & Kegiatan</a>
+                <a href="#donasi" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Donasi</a>
+                <a href="#artikel" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Artikel</a>
+                <a href="#kontak" class="text-gray-300 hover:text-white block px-3 py-2 rounded-md text-base font-medium">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Beranda) -->
+    <section id="beranda" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Image Simulation -->
+        <div class="absolute inset-0 bg-[url('https://placehold.co/1920x1080/1f2937/ffffff?text=Masjid+Interior')] bg-cover bg-center opacity-30"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-gray-900/50 to-gray-900"></div>
+        
+        <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8">
+            <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 tracking-tight">Masjid Al-Ikhlas</h1>
+            <p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10">
+                Merupakan pusat kegiatan ibadah dan keagamaan untuk masyarakat sekitar. Mari bersama-sama membangun umat yang berakhlaq mulia.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#jadwal" class="px-8 py-3 bg-emerald-500 text-white font-semibold rounded-full hover:bg-emerald-600 transition duration-300 shadow-lg">
+                    Jadwal Sholat
+                </a>
+                <a href="#kontak" class="px-8 py-3 bg-transparent border-2 border-white text-white font-semibold rounded-full hover:bg-white hover:text-gray-900 transition duration-300">
+                    Hubungi Kami
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jadwal Sholat Section -->
+    <section id="jadwal" class="py-20 bg-gray-800">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold text-white mb-2">Jadwal Sholat Hari Ini</h2>
+            <p class="text-gray-400 mb-8">Kota Bandung, Jawa Barat | 09 Maret 2026 (Senin)</p>
+            
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-4 text-center">
+                <!-- Subuh -->
+                <div class="bg-gray-700 p-6 rounded-xl border border-gray-600">
+                    <p class="text-emerald-400 font-medium mb-2">Subuh</p>
+                    <p class="text-2xl font-bold text-white">04:38</p>
+                </div>
+                <!-- Dzuhur -->
+                <div class="bg-gray-700 p-6 rounded-xl border border-gray-600">
+                    <p class="text-emerald-400 font-medium mb-2">Dzuhur</p>
+                    <p class="text-2xl font-bold text-white">12:05</p>
+                </div>
+                <!-- Ashar (Current) -->
+                <div class="bg-emerald-600/20 p-6 rounded-xl border-2 border-emerald-500 relative">
+                    <span class="absolute top-2 right-2 bg-emerald-500 text-xs text-white px-2 py-0.5 rounded-full">SEKARANG</span>
+                    <p class="text-emerald-400 font-medium mb-2">Ashar</p>
+                    <p class="text-2xl font-bold text-white">15:24</p>
+                </div>
+                <!-- Maghrib -->
+                <div class="bg-gray-700 p-6 rounded-xl border border-gray-600">
+                    <p class="text-emerald-400 font-medium mb-2">Maghrib</p>
+                    <p class="text-2xl font-bold text-white">18:12</p>
+                </div>
+                <!-- Isya -->
+                <div class="bg-gray-700 p-6 rounded-xl border border-gray-600">
+                    <p class="text-emerald-400 font-medium mb-2">Isya</p>
+                    <p class="text-2xl font-bold text-white">19:25</p>
+                </div>
+            </div>
+            <p class="text-xs text-gray-500 mt-6">*Waktu sholat dapat berubah sewaktu-waktu. Pastikan untuk mengkonfirmasi.</p>
+        </div>
+    </section>
+
+    <!-- Kegiatan Section -->
+    <section id="kegiatan" class="py-20 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white mb-4">Kajian & Kegiatan Masjid</h2>
+                <p class="text-gray-400 max-w-xl mx-auto">Ikuti berbagai kegiatan rutin dan spesial untuk meningkatkan keimanan dan ketaqwaan.</p>
+            </div>
+
+            <!-- Special Event -->
+            <div class="bg-gradient-to-r from-emerald-900 to-gray-800 rounded-2xl p-8 mb-8 border border-emerald-700">
+                <span class="inline-block bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full mb-4">SPESIAL</span>
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center">
+                    <div class="mb-4 md:mb-0">
+                        <h3 class="text-xl font-bold text-white mb-1">Kajian Ramadhan: Meraih Taqwa</h3>
+                        <p class="text-gray-300 text-sm">Ust. Abdullah Al-Hadromi</p>
+                    </div>
+                    <div class="text-left md:text-right">
+                        <p class="text-emerald-400 font-semibold">15 Maret 2025 (Sabtu)</p>
+                        <p class="text-gray-400 text-sm">09:00 - 12:00 WIB | Aula Utama Masjid</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Routine Events -->
+            <h3 class="text-xl font-bold text-white mb-6 border-l-4 border-emerald-500 pl-3">Kegiatan Rutin</h3>
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Routine 1 -->
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 hover:border-emerald-500 transition duration-300">
+                    <h4 class="text-lg font-semibold text-white mb-2">Tafsir Al-Qur'an Juz 'Amma</h4>
+                    <div class="flex items-center text-sm text-gray-400 space-x-4 mb-4">
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            08:00 – 09:30 WIB
+                        </span>
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            Setiap Senin
+                        </span>
+                    </div>
+                    <p class="text-sm text-gray-500">Lokasi: Aula Utama Masjid</p>
+                </div>
+
+                <!-- Routine 2 -->
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 hover:border-emerald-500 transition duration-300">
+                    <h4 class="text-lg font-semibold text-white mb-2">Fiqih Muamalah Kontemporer</h4>
+                    <div class="flex items-center text-sm text-gray-400 space-x-4 mb-4">
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            19:30 – 21:00 WIB
+                        </span>
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            Setiap Rabu
+                        </span>
+                    </div>
+                    <p class="text-sm text-gray-500">Lokasi: Ruang Serbaguna</p>
+                </div>
+
+                <!-- Routine 3 -->
+                <div class="bg-gray-800 rounded-xl p-6 border border-gray-700 hover:border-emerald-500 transition duration-300">
+                    <h4 class="text-lg font-semibold text-white mb-2">Halaqah Tahsin Al-Qur'an</h4>
+                    <div class="flex items-center text-sm text-gray-400 space-x-4 mb-4">
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            20:00 – 21:30 WIB
+                        </span>
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                            Senin & Kamis
+                        </span>
+                    </div>
+                    <p class="text-sm text-gray-500">Pengajar: Ust. Qori' Abdurrashman | Ruang Tahfidz</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donasi Section -->
+    <section id="donasi" class="py-20 bg-gray-800">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-white mb-4">Donasi Online</h2>
+                <p class="text-gray-400 italic max-w-xl mx-auto">"Perumpamaan orang-orang yang menginfakkan hartanya di jalan Allah adalah seperti sebutir biji yang menumbuhkan tujuh tangkai..." (QS. Al-Baqarah: 261)</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Program Donasi -->
+                <div class="md:col-span-2 space-y-6">
+                    <h3 class="text-xl font-bold text-white border-b border-gray-700 pb-2">Program Donasi</h3>
+                    
+                    <!-- Card 1 -->
+                    <div class="bg-gray-900 rounded-xl p-6 border border-gray-700">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-lg font-semibold text-white">Pembangunan Masjid</h4>
+                            <span class="text-emerald-400 font-bold">68%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5 mb-4">
+                            <div class="bg-emerald-500 h-2.5 rounded-full" style="width: 68%"></div>
+                        </div>
+                        <p class="text-gray-400 text-sm">Terkumpul: <span class="text-white font-medium">Rp 340.000.000</span> dari Rp 500.000.000</p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-gray-900 rounded-xl p-6 border border-gray-700">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-lg font-semibold text-white">Beasiswa Santri</h4>
+                            <span class="text-emerald-400 font-bold">42%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5 mb-4">
+                            <div class="bg-yellow-500 h-2.5 rounded-full" style="width: 42%"></div>
+                        </div>
+                        <p class="text-gray-400 text-sm">Mendukung anak yatim & dhuafa. Terkumpul: <span class="text-white font-medium">Rp 42.000.000</span></p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-gray-900 rounded-xl p-6 border border-gray-700">
+                        <div class="flex justify-between items-start mb-4">
+                            <h4 class="text-lg font-semibold text-white">Sumur Wakaf</h4>
+                            <span class="text-emerald-400 font-bold">91%</span>
+                        </div>
+                        <div class="w-full bg-gray-700 rounded-full h-2.5 mb-4">
+                            <div class="bg-emerald-500 h-2.5 rounded-full" style="width: 91%"></div>
+                        </div>
+                        <p class="text-gray-400 text-sm">Sediakan air bersih untuk 3 desa. Terkumpul: <span class="text-white font-medium">Rp 72.800.000</span></p>
+                    </div>
+                </div>
+
+                <!-- Cara Berdonasi -->
+                <div class="bg-gray-900 rounded-xl p-6 border border-gray-700 h-fit">
+                    <h3 class="text-xl font-bold text-white mb-6 border-b border-gray-700 pb-2">Cara Berdonasi</h3>
+                    
+                    <div class="mb-6">
+                        <p class="text-sm text-gray-400 mb-2">Transfer ke rekening berikut:</p>
+                        <div class="bg-gray-800 p-4 rounded-lg mb-3 border border-gray-600">
+                            <p class="text-emerald-400 font-bold">Bank BSI</p>
+                            <p class="text-white text-lg tracking-wider">7123 4567 890</p>
+                            <p class="text-xs text-gray-400 mt-1">a.n Masjid Al-Ikhlas</p>
+                        </div>
+                        <div class="bg-gray-800 p-4 rounded-lg border border-gray-600">
+                            <p class="text-emerald-400 font-bold">Bank BRI</p>
+                            <p class="text-white text-lg tracking-wider">0453 0100 1234 567</p>
+                            <p class="text-xs text-gray-400 mt-1">a.n Masjid Al-Ikhlas</p>
+                        </div>
+                    </div>
+
+                    <div class="border-t border-gray-700 pt-4">
+                        <p class="text-sm text-gray-300 mb-3">Konfirmasi Donasi:</p>
+                        <a href="https://wa.me/6281234567890" class="flex items-center justify-center bg-green-600 hover:bg-green-700 text-white font-medium py-2 px-4 rounded-lg transition duration-300">
+                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artikel Section -->
+    <section id="artikel" class="py-20 bg-gray-900">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center mb-10">
+                <h2 class="text-2xl font-bold text-white">Artikel Islami</h2>
+                <a href="#" class="text-emerald-400 hover:text-emerald-300 text-sm font-medium">Lihat Semua Artikel &rarr;</a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Artikel 1 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-emerald-500 transition duration-300 group">
+                    <div class="h-44 bg-gray-700 bg-[url('https://placehold.co/600x400/2d3748/e2e8f0?text=Sholat')] bg-cover bg-center"></div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-emerald-400 uppercase tracking-wider">Fiqih</span>
+                        <h3 class="text-lg font-semibold text-white mt-2 mb-3 group-hover:text-emerald-400 transition">Keutamaan Sholat Berjamaah di Masjid</h3>
+                        <div class="flex justify-between items-center text-sm text-gray-500">
+                            <span>5 min read</span>
+                            <button class="text-emerald-400 hover:text-white">Baca</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artikel 2 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-emerald-500 transition duration-300 group">
+                    <div class="h-44 bg-gray-700 bg-[url('https://placehold.co/600x400/2d3748/e2e8f0?text=Hati')] bg-cover bg-center"></div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-yellow-400 uppercase tracking-wider">Tazkiyah</span>
+                        <h3 class="text-lg font-semibold text-white mt-2 mb-3 group-hover:text-emerald-400 transition">Cara Menjaga Hati dari Sifat Riya'</h3>
+                        <div class="flex justify-between items-center text-sm text-gray-500">
+                            <span>7 min read</span>
+                            <button class="text-emerald-400 hover:text-white">Baca</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artikel 3 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 hover:border-emerald-500 transition duration-300 group">
+                    <div class="h-44 bg-gray-700 bg-[url('https://placehold.co/600x400/2d3748/e2e8f0?text=Keluarga')] bg-cover bg-center"></div>
+                    <div class="p-6">
+                        <span class="text-xs font-semibold text-blue-400 uppercase tracking-wider">Keluarga</span>
+                        <h3 class="text-lg font-semibold text-white mt-2 mb-3 group-hover:text-emerald-400 transition">Membangun Generasi Qur'an di Rumah</h3>
+                        <div class="flex justify-between items-center text-sm text-gray-500">
+                            <span>4 min read</span>
+                            <button class="text-emerald-400 hover:text-white">Baca</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="py-20 bg-gray-800">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold text-white mb-2">Kontak & Saran Jamaah</h2>
+                <p class="text-gray-400">Sampaikan pertanyaan, kritik, atau saran Anda untuk kemajuan masjid.</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl p-8 md:p-12">
+                <form action="#" method="POST">
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-gray-700 text-sm font-medium mb-2" for="nama">Nama Lengkap</label>
+                            <input type="text" id="nama" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition" placeholder="Masukkan nama lengkap">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 text-sm font-medium mb-2" for="email">Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition" placeholder="contoh@email.com">
+                        </div>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-gray-700 text-sm font-medium mb-2" for="whatsapp">No. WhatsApp</label>
+                            <input type="tel" id="whatsapp" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition" placeholder="08xx-xxxx-xxxx">
+                        </div>
+                        <div>
+                            <label class="block text-gray-700 text-sm font-medium mb-2" for="keperluan">Keperluan</label>
+                            <select id="keperluan" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition bg-white">
+                                <option>-- Pilih keperluan Anda --</option>
+                                <option>Konsultasi</option>
+                                <option>Informasi Kegiatan</option>
+                                <option>Saran & Masukan</option>
+                                <option>Lainnya</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="mb-6">
+                        <label class="block text-gray-700 text-sm font-medium mb-2" for="pesan">Pesan</label>
+                        <textarea id="pesan" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 outline-none transition resize-none" placeholder="Tuliskan pesan atau saran Anda di sini..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-3 px-6 rounded-lg transition duration-300 shadow-lg">
+                        Kirim Pesan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800 py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center text-gray-500">
+            <p>&copy; 2026 Masjid Al-Ikhlas. All rights reserved.</p>
+            <p class="text-xs mt-2">Wawasan Islami | Artikel Islami</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            if (menu.classList.contains('hidden')) {
+                menu.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+            }
+        }
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
+    
+  </body>
+  
+</html>
